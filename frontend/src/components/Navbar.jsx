@@ -43,10 +43,10 @@ const Navbar = ({ favoritesCount = 0 }) => {
             <Film className="w-5 h-5 text-white stroke-[2.2]" />
           </div>
           <div className="flex flex-col">
-            <span className="font-extrabold text-xl tracking-wider font-sans bg-gradient-to-r from-white via-slate-100 to-slate-400 bg-clip-text text-transparent">
-              CINE<span className="text-brand-500">PULSE</span>
+            <span className="font-extrabold text-l tracking-wider font-sans bg-gradient-to-r from-white via-slate-100 to-slate-400 bg-clip-text text-transparent">
+              THAMIZH CINE<span className="text-brand-500">PULSE</span>
             </span>
-            <span className="text-[10px] text-slate-400 tracking-widest uppercase font-semibold -mt-1">
+            <span className="text-[10px] text-slate-400 tracking-widest uppercase font-semibold-mt-5">
               Movie Hub
             </span>
           </div>

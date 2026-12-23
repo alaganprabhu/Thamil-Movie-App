@@ -14,7 +14,7 @@ const Footer = () => {
                 <Film className="w-5 h-5 text-white" />
               </div>
               <span className="font-extrabold text-xl tracking-wider font-sans text-white">
-                CINE<span className="text-brand-500">PULSE</span>
+                THAMIZH CINE<span className="text-brand-500">PULSE</span>
               </span>
             </Link>
             <p className="text-slate-400 text-xs sm:text-sm max-w-md leading-relaxed">
@@ -62,7 +62,7 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-800/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} CinePulse Movie Hub. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Thamizh CinePulse Movie Hub. All rights reserved.</p>
           <div className="flex items-center gap-1">
             <span>Built with</span>
             <Heart className="w-3.5 h-3.5 fill-brand-600 text-brand-600 inline" />
